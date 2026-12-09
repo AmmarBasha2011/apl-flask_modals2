@@ -1,20 +1,20 @@
 {
-  "name": "flask_modals2",
-  "package": "flask-modals2",
-  "version": "1.0.0",
-  "title": "مكتبة flask_modals2 — مكتبة flask_modals2 للغة APL للغة APL",
-  "description": "مكتبة flask_modals2 للغة APL. كلمات عربية للغة APL تلف حزمة flask_modals2.",
-  "entry": "flask_modals2_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "flask-modals2"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "flask_modals2"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-flask_modals2"
+ "name": "flask_modals2",
+ "package": "flask-modals2",
+ "version": "1.0.0",
+ "title": "مكتبة flask_modals2 للغة APL",
+ "description": "مكتبة flask_modals2 للغة APL. كلمات عربية للغة APL تلف حزمة flask_modals2.",
+ "entry": "flask_modals2_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "flask-modals2"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "flask_modals2"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-flask_modals2"
 }

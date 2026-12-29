@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة flask_modals2 للغة APL
 
 مكتبة flask_modals2 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `flask_modals2`.
